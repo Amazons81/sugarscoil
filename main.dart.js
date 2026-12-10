@@ -20778,7 +20778,7 @@ break
 case 7:s=9
 return A.R(A.Q3(B.xl),$async$l_)
 case 9:n.M9()
-n.Ph(A.agR(null,null,null,B.aD,B.iR,B.W,null,B.PC,null,B.Ar,null,null,null,null,null,null,null,null,null,null))
+n.Ph(A.agR(null,null,null,B.aD,B.iR,B.W,null,B.PD,null,B.Ar,null,null,null,null,null,null,null,null,null,null))
 case 8:return A.N(null,r)
 case 1:return A.M(p.at(-1),r)}})
 return A.O($async$l_,r)},
@@ -65095,7 +65095,7 @@ $3(a,b,c){return B.Bj},
 $S:152}
 A.GB.prototype={
 K(a){var s=null,r=A.dw(30),q=t.D
-return new A.ct(B.AB,new A.lJ(A.hQ(B.O,A.c([A.iW(A.c([B.B5,B.Ku,A.o5(s,A.d3(s,B.PA,B.r,s,new A.bS(s,s,A.f_(B.h,2),r,s,B.ev,B.ab),s,s,s,B.AG,s,s,s),B.ap,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.a2y(a),s,s,s,s,s,s)],q),B.af,B.al,B.a2),B.Py],q),B.W,B.aW),B.AC,40,s),s)}}
+return new A.ct(B.AB,new A.lJ(A.hQ(B.O,A.c([A.iW(A.c([B.B5,B.Ku,A.o5(s,A.d3(s,B.PB,B.r,s,new A.bS(s,s,A.f_(B.h,2),r,s,B.ev,B.ab),s,s,s,B.AG,s,s,s),B.ap,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.a2y(a),s,s,s,s,s,s)],q),B.af,B.al,B.a2),B.Pz],q),B.W,B.aW),B.AC,40,s),s)}}
 A.a2y.prototype={
 $0(){return A.l_(this.a)},
 $S:0}
@@ -65526,9 +65526,9 @@ m=m?B.kk:B.h.b0(0.6)
 k=new A.b_(6,6)
 l=A.lb(9,l)
 o.push(A.o5(i,new A.qV(new A.bS(m,i,i,new A.cx(k,k,k,k),i,i,B.ab),l,B.AN,B.ae,B.h4,i,i),B.ap,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.a5A(j,n),i,i,i,i,i,i))}o=A.iW(o,B.af,B.q4,B.a2)
-m=A.hO(A.iW(A.c([A.abc(A.nz(j.f===0?B.PE:B.dG,i,i),1),new A.K2(new A.a5B(a),i)],p),B.af,B.al,B.a2),46,i)
+m=A.hO(A.iW(A.c([A.abc(A.nz(j.f===0?B.Pw:B.dG,i,i),1),new A.K2(new A.a5B(a),i)],p),B.af,B.al,B.a2),46,i)
 l=j.a.c
-return new A.ct(B.Az,A.fw(A.c([new A.ct(B.AI,new A.fS(B.IC,q,B.x,B.cp,i),i),B.vQ,new A.fS(g,q,B.ky,B.GF,i),B.iP,o,B.Kf,new A.ct(B.AH,m,i),B.Kg,new A.fS(A.RV(A.iW(A.c([A.aee(20,B.kO,"INSTALL NOW",new A.a5C(a)),B.Ka,B.uX],p),B.af,B.al,B.bS),B.c7),l,B.bm,B.cp,i)],p),B.a2),i)}}
+return new A.ct(B.Az,A.fw(A.c([new A.ct(B.AI,new A.fS(B.IC,q,B.x,B.cp,i),i),B.vQ,new A.fS(g,q,B.ky,B.GF,i),B.iP,o,B.Ke,new A.ct(B.AH,m,i),B.Kg,new A.fS(A.RV(A.iW(A.c([A.aee(20,B.kO,"INSTALL NOW",new A.a5C(a)),B.Ka,B.uX],p),B.af,B.al,B.bS),B.c7),l,B.bm,B.cp,i)],p),B.a2),i)}}
 A.a5t.prototype={
 $1(a){return this.a.l()},
 $S:4}
@@ -65597,11 +65597,11 @@ for(r=0;r<3;++r)s.push(new A.ct(B.Ay,p[r],q))
 s=A.fw(s,B.a2)}return new A.ct(B.h6,A.nz(new A.il(B.x8,new A.fS(new A.lJ(A.fw(A.c([B.IB,B.Ki,s],o),B.a2),B.AM,28,q),this.c,B.x,B.cp,q),q),q,q),q)}}
 A.qo.prototype={
 K(a){var s=this,r=null,q=A.f_(B.h,2),p=t.D
-return A.fw(A.c([A.hQ(B.bx,A.c([new A.lw(new A.wi(s.d,84,r),8,0.03,r),A.hF(r,A.d3(B.O,A.eO(""+s.c,B.Mk,r),B.r,r,new A.bS(r,r,q,r,r,B.ev,B.bB),r,32,r,r,r,r,32),r,r,-10,r,-6,r)],p),B.r,B.aW),B.Ke,A.eO(s.e,B.Nq,r),B.Kk,A.eO(s.f,B.NE,B.av)],p),B.a2)}}
+return A.fw(A.c([A.hQ(B.bx,A.c([new A.lw(new A.wi(s.d,84,r),8,0.03,r),A.hF(r,A.d3(B.O,A.eO(""+s.c,B.Mk,r),B.r,r,new A.bS(r,r,q,r,r,B.ev,B.bB),r,32,r,r,r,r,32),r,r,-10,r,-6,r)],p),B.r,B.aW),B.Kf,A.eO(s.e,B.Nq,r),B.Kk,A.eO(s.f,B.NE,B.av)],p),B.a2)}}
 A.BF.prototype={
 K(a){var s,r=null,q=t.D,p=A.c([],q)
 for(s=0;s<5;++s)p.push(new A.lw(new A.wi(B.l2[s],40,r),7,0.03,r))
-return new A.ct(B.h6,A.nz(new A.il(B.x9,new A.fS(new A.lJ(A.fw(A.c([A.aco(B.c2,p,0,10),B.vQ,B.AW,B.iO,B.Px,B.vR,A.fw(A.c([A.RV(A.aee(26,B.kO,"INSTALL NOW",new A.Qa(a)),B.c7),B.vP,B.AV],q),B.a2)],q),B.a2),B.AL,28,r),this.c,B.x,B.cp,r),r),r,r),r)}}
+return new A.ct(B.h6,A.nz(new A.il(B.x9,new A.fS(new A.lJ(A.fw(A.c([A.aco(B.c2,p,0,10),B.vQ,B.AW,B.iO,B.Py,B.vR,A.fw(A.c([A.RV(A.aee(26,B.kO,"INSTALL NOW",new A.Qa(a)),B.c7),B.vP,B.AV],q),B.a2)],q),B.a2),B.AL,28,r),this.c,B.x,B.cp,r),r),r,r),r)}}
 A.Qa.prototype={
 $0(){return A.l_(this.a)},
 $S:0}
@@ -68507,11 +68507,11 @@ B.b2=new A.ll(0,"start")
 B.c1=new A.a2Y(1,"down")
 B.em=new A.ea(600)
 B.NN=new A.j(!0,B.h,null,null,null,null,10,B.em,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.Pz=new A.e_("GET IT ON",null,B.NN,null,null)
+B.PA=new A.e_("GET IT ON",null,B.NN,null,null)
 B.bn=new A.ea(700)
 B.NP=new A.j(!0,B.h,null,null,null,null,21,B.bn,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.Pw=new A.e_("Google Play",null,B.NP,null,null)
-B.Db=s([B.Pz,B.Pw],t.D)
+B.Px=new A.e_("Google Play",null,B.NP,null,null)
+B.Db=s([B.PA,B.Px],t.D)
 B.zT=new A.nL(B.aC,B.al,B.a2,B.b2,null,B.c1,null,0,B.Db,null)
 B.cY=new A.ll(1,"end")
 B.af=new A.ll(2,"center")
@@ -69926,10 +69926,10 @@ B.H2=new A.DX(1,"landscape")
 B.H3=new A.uS(null)
 B.AK=new A.aG(24,30,24,40)
 B.wa=new A.j(!0,B.h,null,null,null,null,13,B.bn,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.d9,null,null,null)
-B.PD=new A.e_("Privacy Policy   \u2022   Terms   \u2022   Contact",null,B.wa,null,null)
+B.PE=new A.e_("Privacy Policy   \u2022   Terms   \u2022   Contact",null,B.wa,null,null)
 B.iP=new A.ca(null,8,null,null)
-B.PB=new A.e_("\xa9 2026 Sugar Coil. All rights reserved.",null,B.wa,null,null)
-B.D1=s([B.PD,B.iP,B.PB],t.D)
+B.PC=new A.e_("\xa9 2026 Sugar Coil. All rights reserved.",null,B.wa,null,null)
+B.D1=s([B.PE,B.iP,B.PC],t.D)
 B.zS=new A.nL(B.aC,B.al,B.a2,B.af,null,B.c1,null,0,B.D1,null)
 B.H6=new A.ct(B.AK,B.zS,null)
 B.H7=new A.uX(null)
@@ -70215,10 +70215,10 @@ B.Kc=new A.ca(1/0,1/0,null,null)
 B.S9=new A.a3m(0,"material")
 B.yz=new A.rr(null)
 B.Kd=new A.ca(34,34,B.yz,null)
-B.Ke=new A.ca(null,12,null,null)
+B.Ke=new A.ca(null,0,null,null)
+B.Kf=new A.ca(null,12,null,null)
 B.iO=new A.ca(null,14,null,null)
 B.vP=new A.ca(null,16,null,null)
-B.Kf=new A.ca(null,1,null,null)
 B.vQ=new A.ca(null,22,null,null)
 B.Kg=new A.ca(null,24,null,null)
 B.Kh=new A.ca(null,26,null,null)
@@ -70577,17 +70577,17 @@ B.Lr=new A.j(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null
 B.Pu=new A.cN(B.Nb,B.M7,B.Nc,B.NH,B.LP,B.LX,B.Mr,B.NB,B.ME,B.O5,B.Lj,B.LC,B.O2,B.On,B.Lr)
 B.Op=new A.j(!0,B.h,null,null,null,null,16,B.cf,null,1,null,null,null,null,null,null,null,null,null,null,null,null,B.hN,null,null,null)
 B.Pv=new A.e_("Loading...",null,B.Op,null,null)
+B.OR=new A.j(!0,B.h,null,null,null,null,14,B.cf,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.d9,null,null,null)
+B.Pw=new A.e_("       swipe            \u2192",null,B.OR,null,null)
 B.Jf=new A.eN(B.aD,B.j,8)
 B.D2=s([B.Jf],t.kO)
 B.Ol=new A.j(!0,B.h,null,null,null,null,19,B.cf,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.D2,null,null,null)
-B.Px=new A.e_("Tap, match and clear the donut!",null,B.Ol,B.av,null)
+B.Py=new A.e_("Tap, match and clear the donut!",null,B.Ol,B.av,null)
 B.Ng=new A.j(!0,B.h,null,null,null,null,19,B.aQ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.hN,null,null,null)
-B.Py=new A.e_("Sugar Coil",null,B.Ng,null,null)
+B.Pz=new A.e_("Sugar Coil",null,B.Ng,null,null)
 B.Ml=new A.j(!0,B.cT,null,null,null,null,null,B.aQ,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.PA=new A.e_("PLAY",null,B.Ml,null,null)
-B.PC=new A.e_("Could not open the Play Store. Link copied instead.",null,null,null,null)
-B.OR=new A.j(!0,B.h,null,null,null,null,14,B.cf,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.d9,null,null,null)
-B.PE=new A.e_("Swipe to see more  \u2192",null,B.OR,null,null)
+B.PB=new A.e_("PLAY",null,B.Ml,null,null)
+B.PD=new A.e_("Could not open the Play Store. Link copied instead.",null,null,null,null)
 B.S8=new A.a2v(0,"system")
 B.GL=new A.k(0.056,0.024)
 B.GU=new A.k(0.108,0.3085)
